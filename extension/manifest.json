@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Diagram Lens for GitHub",
+  "version": "1.0.0",
+  "minimum_chrome_version": "133",
+  "description": "在 GitHub 仓库原地查看流程图。点击放大，滚轮缩放，拖动平移，双击复位，Esc 关闭。",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://github.com/*"
+      ],
+      "js": [
+        "lens.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
